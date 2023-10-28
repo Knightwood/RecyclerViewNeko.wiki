@@ -1,6 +1,6 @@
 
 
-## 一个只具有单个viewholder种类的rv，各种用法的示例
+# 一个只具有单个viewholder种类的rv，各种用法的示例
 
 ```
 /**
@@ -60,9 +60,9 @@ fun nekoSingleTest() {
 }
 ```
 
-## 多种viewholder的例子（将基于最开始的例子讲解，省略一些配置过程）
+# 多种viewholder的例子（将基于最开始的例子讲解，省略一些配置过程）
 
-### 情况一：使用viewTypeParser区分viewtype
+## 情况一：使用viewTypeParser区分viewtype
 
 ```
     /**
@@ -124,7 +124,7 @@ fun nekoSingleTest() {
     }
 ```
 
-### 情况二：使用ItemViewDelegate中的isForViewType方法来判断viewtype
+## 情况二：使用ItemViewDelegate中的isForViewType方法来判断viewtype
 
     inner class Delegate1 : ItemViewDelegate<String>(R.layout.item_1) {
         // 绑定数据到viewholder
@@ -186,7 +186,7 @@ fun nekoSingleTest() {
         }.show()//调用show方法完成recycleview的显示
     
     }
-## 利用concatAdapter连接多种adapter
+# 利用concatAdapter连接多种adapter
 
 ```
 /**
@@ -233,7 +233,7 @@ fun concatTest() {
 
 
 
-##  状态页
+#  状态页
 
 ```
   /**
@@ -293,7 +293,7 @@ fun concatTest() {
 
 
 
-## header和footer
+# header和footer
 
 ```
 
@@ -413,7 +413,7 @@ fun concatTest() {
 
 
 
-## paging3adapter
+# paging3adapter
 
 ```
 /**
@@ -454,7 +454,7 @@ fun pagingTest() {
 
 
 
-## listadapter
+# listadapter
 
 ```
 /**
