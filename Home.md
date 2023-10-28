@@ -62,7 +62,7 @@ fun nekoSingleTest() {
 
 ## 多种viewholder的例子（将基于最开始的例子讲解，省略一些配置过程）
 
-### 情况一：使用viewTypeParser区分viewtype
+### 方式一：使用viewTypeParser区分viewtype
 
 ```kotlin
     /**
@@ -124,7 +124,7 @@ fun nekoSingleTest() {
     }
 ```
 
-### 情况二：使用ItemViewDelegate中的isForViewType方法来判断viewtype
+### 方式二：使用ItemViewDelegate中的isForViewType方法来判断viewtype
 ```kotlin
     inner class Delegate1 : ItemViewDelegate<String>(R.layout.item_1) {
         // 绑定数据到viewholder
