@@ -1,3 +1,17 @@
+各个方法都是Context的扩展方法，在activity中可以直接调用，在fragment中需要先requestActivity再调用
+例如：
+```
+requireActivity().run {
+    neko = paging3Neko<MediaResourceEntity>
+    //...
+}
+```
+* 普通recycleradapter：neko()
+* paging3adapter : paging3Neko()
+* listadapter : listNeko()
+* concatadapter : concatNeko()
+* header、footer ： withLoadStatus()
+* 页面状态 ： withPageState()
 
 
 ## 一个只具有单个viewholder种类的rv，各种用法的示例
@@ -478,6 +492,8 @@ fun pagingTest() {
             }
         }
     }.done()
+    //提交数据
+    pagingConfig.nekoPagingAdapter.submitData(pagingData)//提交数据
     //刷新数据
     pagingConfig.nekoPagingAdapter.notifyItemChanged(3)
 }
@@ -529,7 +545,7 @@ fun listNekoTest() {
 
     }.done()
 
-    neko.mDatas[1] = "eee"
+    d[1] = "eee"
     //刷新数据
     neko.submitList(d)
     //刷新数据
